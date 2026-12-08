@@ -806,105 +806,26 @@ var TEMPORADAS = {
 };
 
 var VARONIL = [
-  {r:1, n:'Tec Santa Fe',       c:'Centro',   pg:16,pp:2, pj:18,pf:1622,pc:1298},
-  {r:2, n:'Tec Monterrey',      c:'Norte',    pg:13,pp:2, pj:15,pf:1111,pc:904},
-  {r:3, n:'Tec Toluca',         c:'Centro',   pg:13,pp:3, pj:16,pf:1290,pc:1150},
-  {r:4, n:'Anáhuac Querétaro',  c:'Bajío',    pg:11,pp:4, pj:15,pf:1307,pc:1173},
-  {r:5, n:'Interamericana',     c:'Sur',      pg:11,pp:7, pj:18,pf:1337,pc:1285},
-  {r:6, n:'CEU',                c:'Norte',    pg:10,pp:4, pj:14,pf:1070,pc:921},
-  {r:7, n:'Tec Puebla',         c:'Centro',   pg:10,pp:4, pj:14,pf:1070,pc:985},
-  {r:8, n:'UANL',               c:'Norte',    pg:10,pp:5, pj:15,pf:1091,pc:1052},
-  {r:9, n:'UPAEP',              c:'Centro',   pg:9, pp:7, pj:16,pf:1259,pc:1249},
-  {r:10,n:'UMAD',               c:'Centro',   pg:7, pp:7, pj:14,pf:1042,pc:986},
-  {r:11,n:'CETYS Mexicali',     c:'Pacífico', pg:7, pp:9, pj:16,pf:1079,pc:1107},
-  {r:12,n:'UDLAP',              c:'Bajío',    pg:7, pp:10,pj:17,pf:1177,pc:1242},
-  {r:13,n:'UANE',               c:'Norte',    pg:6, pp:9, pj:15,pf:964, pc:1076},
+  {r:1, n:'Tec Santa Fe',       c:'Centro',   pg:18,pp:2, pj:20,pf:1811,pc:1469},
+  {r:2, n:'Tec Toluca',         c:'Centro',   pg:14,pp:3, pj:17,pf:1396,pc:1225},
+  {r:3, n:'Tec Monterrey',      c:'Norte',    pg:13,pp:2, pj:15,pf:1111,pc:904},
+  {r:4, n:'Interamericana',     c:'Sur',      pg:12,pp:7, pj:19,pf:1394,pc:1339},
+  {r:5, n:'Anáhuac Querétaro',  c:'Bajío',    pg:11,pp:4, pj:15,pf:1307,pc:1173},
+  {r:6, n:'UANL',               c:'Norte',    pg:11,pp:5, pj:16,pf:1179,pc:1138},
+  {r:7, n:'CEU',                c:'Norte',    pg:10,pp:4, pj:14,pf:1070,pc:921},
+  {r:8, n:'Tec Puebla',         c:'Centro',   pg:10,pp:5, pj:15,pf:1132,pc:1064},
+  {r:9, n:'UPAEP',              c:'Centro',   pg:9, pp:8, pj:17,pf:1313,pc:1306},
+  {r:10,n:'UMAD',               c:'Centro',   pg:8, pp:7, pj:15,pf:1121,pc:1048},
+  {r:11,n:'UDLAP',              c:'Bajío',    pg:8, pp:11,pj:19,pf:1322,pc:1387},
+  {r:12,n:'UANE',               c:'Norte',    pg:7, pp:10,pj:17,pf:1310,pc:1326},
+  {r:13,n:'CETYS Mexicali',     c:'Pacífico', pg:7, pp:10,pj:17,pf:1144,pc:1187},
   {r:14,n:'Montrer',            c:'Norte',    pg:5, pp:10,pj:15,pf:949, pc:1027},
-  {r:15,n:'UP México',          c:'Centro',   pg:4, pp:12,pj:16,pf:1039,pc:1149},
-  {r:16,n:'Anáhuac Xalapa',     c:'Sur',      pg:4, pp:14,pj:18,pf:1188,pc:1353},
-  {r:17,n:'UACJ',               c:'Norte',    pg:3, pp:11,pj:14,pf:872, pc:1034},
-  {r:18,n:'Tec Guadalajara',    c:'Pacífico', pg:3, pp:12,pj:15,pf:1081,pc:1242},
+  {r:15,n:'Anáhuac Xalapa',     c:'Sur',      pg:5, pp:14,pj:19,pf:1269,pc:1428},
+  {r:16,n:'Tec Guadalajara',    c:'Pacífico', pg:4, pp:12,pj:16,pf:1161,pc:1307},
+  {r:17,n:'UP México',          c:'Centro',   pg:4, pp:13,pj:17,pf:1110,pc:1232},
+  {r:18,n:'UACJ',               c:'Norte',    pg:3, pp:11,pj:14,pf:872, pc:1034},
   {r:19,n:'UV',                 c:'Sur',      pg:2, pp:13,pj:15,pf:876, pc:1165},
 ]
-
-// ============================================================
-// JUEGOS — resultados partido a partido
-// Actualizar cada semana para mejorar SOS y H2H del simulador
-// l = índice local en VARONIL/FEMENIL (0-based), v = índice visitante
-// pl = pts local, pv = pts visitante, j = jornada
-// ============================================================
-var JUEGOS_V = [
-  // ── Jornada 7 (26 oct – 1 nov 2026) — CONFIRMADOS ──
-  {l:17,v:10,pl:72, pv:67, j:7},
-  {l:13,v:0, pl:51, pv:91, j:7},
-  {l:18,v:7, pl:65, pv:69, j:7},
-  {l:16,v:8, pl:72, pv:83, j:7},
-  {l:3, v:1, pl:68, pv:91, j:7},
-  {l:18,v:10,pl:58, pv:70, j:7},
-  {l:11,v:5, pl:54, pv:63, j:7},
-  {l:12,v:2, pl:74, pv:78, j:7},
-  {l:9, v:6, pl:76, pv:69, j:7},
-  {l:17,v:7, pl:86, pv:88, j:7},
-  {l:11,v:1, pl:76, pv:73, j:7},
-  {l:13,v:4, pl:79, pv:82, j:7},
-  {l:16,v:6, pl:82, pv:77, j:7},
-  {l:9, v:8, pl:71, pv:101,j:7},
-  {l:3, v:5, pl:81, pv:82, j:7},
-  {l:12,v:14,pl:60, pv:83, j:7},
-  // ── Jornada 8 (4-7 nov 2026) — CONFIRMADOS ──
-  {l:6, v:8, pl:87, pv:90, j:8},
-  {l:11,v:8, pl:60, pv:69, j:8},
-  {l:0, v:18,pl:116,pv:42, j:8},
-  {l:0, v:17,pl:119,pv:66, j:8},
-
-  // ── Jornada 9 (13-16 nov 2026) — CONFIRMADOS ──
-  {l:2, v:1, pl:62, pv:64, j:9},
-  {l:7, v:12,pl:90, pv:62, j:9},
-  {l:2, v:5, pl:86, pv:82, j:9},
-  {l:16,v:13,pl:91, pv:83, j:9},
-  {l:11,v:18,pl:73, pv:54, j:9},
-  {l:10,v:12,pl:77, pv:52, j:9},
-  {l:14,v:5, pl:89, pv:78, j:9},
-  {l:9, v:15,pl:67, pv:68, j:9},
-  {l:8, v:0, pl:83, pv:93, j:9},
-  {l:6, v:4, pl:57, pv:83, j:9},
-  {l:3, v:17,pl:85, pv:65, j:9},
-  {l:11,v:17,pl:60, pv:65, j:9},
-  {l:6, v:0, pl:81, pv:101,j:9},
-  {l:8, v:4, pl:81, pv:79, j:9},
-  {l:16,v:15,pl:60, pv:70, j:9},
-  {l:14,v:1, pl:58, pv:86, j:9},
-  {l:9, v:13,pl:92, pv:80, j:9},
-  {l:3, v:18,pl:91, pv:66, j:9},
-]
-var JUEGOS_F = [
-  // Agregar resultados femenil conforme se conozcan
-
-  // ── Jornada 10 (20-30 nov 2025) ──
-  {l:0, v:3, pl:97, pv:84, j:10},   // SF 97 - TOL 84
-  {l:16,v:10,pl:51, pv:67, j:10},   // GDL 51 - UDLAP 67
-  {l:7, v:99,pl:79, pv:77, j:10},   // INT 79 - UACH 77
-  {l:15,v:5, pl:64, pv:68, j:10},   // XALAPA 64 - AQ 68
-  {l:11,v:10,pl:62, pv:59, j:10},   // CETYS 62 - UDLAP 59
-  {l:3, v:99,pl:82, pv:69, j:10},   // TOL 82 - UACH 69
-  {l:12,v:99,pl:79, pv:75, j:10},   // UANE 79 - TEC HIDALGO 75
-  {l:4, v:99,pl:98, pv:91, j:10},   // UANL 98 - TEC HIDALGO 91
-
-  // ── Jornada 11 (28-29 nov 2025) ──
-  {l:11,v:1, pl:66, pv:75, j:11},   // CETYS 66 - MTY 75
-  {l:15,v:6, pl:69, pv:74, j:11},   // XALAPA 69 - PUE 74 (OT)
-  {l:14,v:7, pl:74, pv:81, j:11},   // UP 74 - INT 81
-  {l:3, v:12,pl:77, pv:42, j:11},   // TOL 77 - UANE 42
-  {l:0, v:8, pl:99, pv:101,j:11},   // SF 99 - UPAEP 101 (5OT)
-  {l:11,v:2, pl:68, pv:64, j:11},   // CETYS 68 - CEU 64
-  {l:10,v:6, pl:82, pv:86, j:11},   // UDLAP 82 - PUE 86
-  {l:14,v:8, pl:62, pv:80, j:11},   // UP 62 - UPAEP 80
-  {l:5, v:13,pl:95, pv:74, j:11},   // AQ 95 - MON 74
-  {l:16,v:1, pl:59, pv:80, j:11},   // GDL 59 - MTY 80
-  {l:3, v:4, pl:105,pv:79, j:11},   // TOL 105 - UANL 79
-  {l:15,v:9, pl:61, pv:71, j:11},   // XALAPA 61 - UMAD 71
-  {l:0, v:7, pl:78, pv:76, j:11},   // SF 78 - INT 76
-];
 
 function getJuegos(genero) { return genero === 'M' ? JUEGOS_V : JUEGOS_F; }
 
@@ -916,7 +837,19 @@ function calcRacha(juegos, idx) {
   if (!propios.length) return 0;
   let racha = 0, dir = null;
   for (let k = propios.length - 1; k >= 0; k--) {
-    const p = propios[k];
+    const p = propios[k
+  // ── Jornada 12 (02-07 dic 2025) ──
+  {l:8, v:7, pl:54, pv:57, j:12},   // UPAEP 54 - INT 57
+  {l:10,v:15,pl:75, pv:81, j:12},   // UDLAP 75 - XALAPA 81
+  {l:9, v:6, pl:79, pv:62, j:12},   // UMAD 79 - PUE 62
+  {l:0, v:14,pl:83, pv:71, j:12},   // SF 83 - UP 71
+  {l:3, v:99,pl:106,pv:75, j:12},   // TOL 106 - TEC HIDALGO 75
+  {l:12,v:4, pl:86, pv:88, j:12},   // UANE 86 - UANL 88
+  {l:16,v:11,pl:80, pv:65, j:12},   // GDL 80 - CETYS 65
+  {l:99,v:10,pl:64, pv:70, j:12},   // UACH 64 - UDLAP 70
+  {l:0, v:99,pl:106,pv:100,j:12},   // SF 106 - TEC HIDALGO 100
+  {l:99,v:12,pl:87, pv:88, j:12},   // UACH 87 - UANE 88
+];
     const gano = (p.l === idx ? p.pl : p.pv) > (p.l === idx ? p.pv : p.pl);
     if (dir === null) { dir = gano ? 'W' : 'L'; racha = gano ? 1 : -1; }
     else if ((dir === 'W' && gano) || (dir === 'L' && !gano)) racha += (dir === 'W' ? 1 : -1);
